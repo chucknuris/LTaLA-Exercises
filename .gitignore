@@ -1,0 +1,47 @@
+# Data files
+*.csv
+*.pkl
+*.parquet
+
+# Processed data directory
+processed_data/
+
+# Sampled data
+studentVle_sampled.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visualizations (optional - keep if you want to commit them)
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Log files
+*.log
+
